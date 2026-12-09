@@ -14,7 +14,7 @@
     "converter"
   ],
   "author": "grenudi",
-  "license": "MIT",
+  "license": "0BSD",
   "dependencies": {
     "get-pixels": "^3.3.0"
   }
